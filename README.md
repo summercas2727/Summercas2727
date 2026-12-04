@@ -1,6 +1,6 @@
 # Summercas2727
 
-**Now:** Indie hacker in Melbourne, Australia
+**Now:** Independent developer creator
 
 - Building **a local-first note taking app**
 - Studying **observability**
